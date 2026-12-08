@@ -4,7 +4,7 @@ Starter kit praktikum Security Monitoring & Observability (ELK Stack, Prometheus
 Starter kit asli tidak bisa jalan apa adanya di Docker Compose/WSL2 (lihat bagian *Perbaikan dari starter*).
 Di versi ini seluruh stack sudah jalan: log dan metrik masuk, target Prometheus UP, dan notifikasi Alertmanager terkirim.
 
-**Bagian yang menjadi tugas sengaja dikosongkan.** Lihat [Tugas untuk kelompok](#tugas-untuk-kelompok).
+**Bagian yang menjadi tugas sengaja dikosongkan.** Lihat [Tugas untuk kelompok](#tugas-untuk-kelompok) dan checklist lengkap di [`TODO.txt`](TODO.txt).
 
 ## Arsitektur
 
